@@ -1,0 +1,6 @@
+{
+  "name": "MMU Verilog Lab",
+  "description": "Interactive platform for designing, simulating, and verifying a 32-bit set-associative Memory Management Unit (MMU) with TLB and Page-Table Walker in Verilog HDL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

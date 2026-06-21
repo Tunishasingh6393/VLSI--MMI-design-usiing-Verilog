@@ -1,0 +1,23 @@
+# synth.ys
+# Yosys synthesis script for Memory Management Unit (MMU)
+
+# 1. Read Verilog source files
+read_verilog rtl/tlb.v
+read_verilog rtl/perm.v
+read_verilog rtl/ptw.v
+read_verilog rtl/mmu.v
+
+# 2. Check design hierarchy and set top module
+hierarchy -check -top mmu
+
+# 3. High-level synthesis optimizations
+synth -top mmu
+
+# 4. Map to target logical library gates (standard cell representations)
+opt_clean -purge
+
+# 5. Output synthesis report details
+stat
+
+# 6. Write out netlist representation in JSON formats
+# write_json reports/mmu_netlist.json

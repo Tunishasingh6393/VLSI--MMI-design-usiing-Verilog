@@ -1,0 +1,43 @@
+# Standard Verilog / EDA Simulation & HW Build Ignored Files
+
+# --- Icarus Verilog outputs ---
+*.out
+*.vvp
+*.vcd
+*.lxt
+*.lxt2
+*.fst
+mmu_simulator
+mmu_tb.vvp
+
+# --- Yosys Synthesis reports & intermediate dumps ---
+yosys_synth.log
+synth.log
+*.dot
+*.json
+show.dot
+
+# --- Xilinx Vivado Build artifacts & project directories ---
+.Xil/
+*.jou
+*.log
+*.str
+*.backup
+*.dir/
+*.ip_user_files/
+*.hw/
+*.sim/
+*.runs/
+*.cache/
+*.srcs/
+*.xpr
+*.pb
+*.rpt
+work/
+obj_dir/
+
+# --- Temporary System Files ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
